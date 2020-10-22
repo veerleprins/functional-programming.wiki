@@ -1,0 +1,7 @@
+- [Home](https://github.com/veerleprins/functional-programming/wiki)
+- [Case](https://github.com/veerleprins/functional-programming/wiki/Case)
+- [Research](https://github.com/veerleprins/functional-programming/wiki/Research)
+- [Concept](https://github.com/veerleprins/functional-programming/wiki/Concept)
+- [Collect the Data](https://github.com/veerleprins/functional-programming/wiki/CollectData)
+- [Cleaning the Data](https://github.com/veerleprins/functional-programming/wiki/CleaningData)
+- [Log](https://github.com/veerleprins/functional-programming/wiki/Log)
