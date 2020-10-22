@@ -3,7 +3,7 @@
 ### What went right?
 ### What went wrong?
 
-## Monday 19/10/20
+## :soccer: Monday 19/10/20
 Today we started with the Kick-off of the entire project. First a presentation was given by the teachers Danny, Robert and Laurens what exactly was expected of us this period. After this, a presentation was given by the clients Xander van Uffelen and Joris Tieleman of *De Volkskrant*. The theme we will be working on in the coming weeks is 'Cars in the city'.
 
 In between we had a stand-up with the support group in which we got to know each other based on our earlier work on the Miro board. My support group includes the students: Sergio Eijben, Tim van Alphen, Merlijn Bergevoet, Jordy Fronik and Lars Ruijs.
@@ -19,7 +19,7 @@ What went well was that I immediately continued typing the debriefing into the w
 ### What went wrong?
 Actually, nothing really went wrong today because I haven't really worked with the dataset or code yet.
 
-## Thuesday 20/10/20 - Stand-up with Gijs Laarman
+## :one: Thuesday 20/10/20 - Stand-up with Gijs Laarman
 We started the day with a stand-up with the whole tech track telling that after the stand-up there was a lecture with a JavaScript recap. Despite the fact that I took the Tech block in the second year, it seemed smart to refresh my knowledge by attending this lecture.
 
 Around 4:00 PM we had a stand-up with the support group and Gijs Laarman to discuss what we did, what problems we encounter and what we will continue on Wednesday. After this there was a lecture in which Robert explained how to load the JSON data.
@@ -35,7 +35,7 @@ What went well today is that I already started looking at regex as I didn't know
 ### What went wrong?
 What didn't go well today was mainly that I didn't really understand the total assignment yet. I didn't really know where and how to start yet. I have indicated this in the stand-up.
 
-## Wednesday 21/10/20 - Stand-up with Laurens Aarnoudse
+## :two: Wednesday 21/10/20 - Stand-up with Laurens Aarnoudse
 We started the day with a live coding lecture from Laurens who was explaining how to retrieve the JSON data using a server and without a server. He also explained how you can start using certain methods such as .filter () in the Survey dataset (for practice).
 
 Around 4:00 PM we had a stand-up with the support group and Laurens Aarnoudse to discuss what we did, what problems we encounter and what we will continue on Wednesday.
@@ -51,7 +51,7 @@ What went well was that I managed to remove all '#' signs from the eye color dat
 ### What went wrong?
 Today I did not have a lot of concentration, so I felt I could not do that much. Also, I thought you could extract the JSON data from your fetch and save it as variable while you couldn't. I searched for this for 1.5 hours without success.
 
-## Thursday 22/10/20 - Stand-up with Gijs Laarman
+## :Three: Thursday 22/10/20 - Stand-up with Gijs Laarman
 
 Around 4:40 PM we had a stand-up with the support group and Gijs Laarman to discuss what we did, what problems we encounter and what we will continue on Wednesday.
 ### What did I do?
