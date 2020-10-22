@@ -19,6 +19,7 @@ What went well was that I immediately continued typing the debriefing into the w
 ### What went wrong?
 Actually, nothing really went wrong today because I haven't really worked with the dataset or code yet.
 
+
 ## :one: Thuesday 20/10/20 - Stand-up with Gijs Laarman
 We started the day with a stand-up with the whole tech track telling that after the stand-up there was a lecture with a JavaScript recap. Despite the fact that I took the Tech block in the second year, it seemed smart to refresh my knowledge by attending this lecture.
 
@@ -50,6 +51,7 @@ What went well was that I managed to remove all '#' signs from the eye color dat
 
 ### What went wrong?
 Today I did not have a lot of concentration, so I felt I could not do that much. Also, I thought you could extract the JSON data from your fetch and save it as variable while you couldn't. I searched for this for 1.5 hours without success.
+
 
 ## :three: Thursday 22/10/20 - Stand-up with Gijs Laarman
 
