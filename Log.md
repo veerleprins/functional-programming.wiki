@@ -20,6 +20,7 @@ What went well was that I immediately continued typing the debriefing into the w
 Actually, nothing really went wrong today because I haven't really worked with the dataset or code yet.
 
 
+
 ## :one: Thuesday 20/10/20 - Stand-up with Gijs Laarman
 We started the day with a stand-up with the whole tech track telling that after the stand-up there was a lecture with a JavaScript recap. Despite the fact that I took the Tech block in the second year, it seemed smart to refresh my knowledge by attending this lecture.
 
@@ -36,6 +37,8 @@ What went well today is that I already started looking at regex as I didn't know
 ### What went wrong?
 What didn't go well today was mainly that I didn't really understand the total assignment yet. I didn't really know where and how to start yet. I have indicated this in the stand-up.
 
+
+
 ## :two: Wednesday 21/10/20 - Stand-up with Laurens Aarnoudse
 We started the day with a live coding lecture from Laurens who was explaining how to retrieve the JSON data using a server and without a server. He also explained how you can start using certain methods such as .filter () in the Survey dataset (for practice).
 
@@ -51,6 +54,7 @@ What went well was that I managed to remove all '#' signs from the eye color dat
 
 ### What went wrong?
 Today I did not have a lot of concentration, so I felt I could not do that much. Also, I thought you could extract the JSON data from your fetch and save it as variable while you couldn't. I searched for this for 1.5 hours without success.
+
 
 
 ## :three: Thursday 22/10/20 - Stand-up with Gijs Laarman
