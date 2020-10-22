@@ -51,7 +51,7 @@ What went well was that I managed to remove all '#' signs from the eye color dat
 ### What went wrong?
 Today I did not have a lot of concentration, so I felt I could not do that much. Also, I thought you could extract the JSON data from your fetch and save it as variable while you couldn't. I searched for this for 1.5 hours without success.
 
-## :Three: Thursday 22/10/20 - Stand-up with Gijs Laarman
+## :three: Thursday 22/10/20 - Stand-up with Gijs Laarman
 
 Around 4:40 PM we had a stand-up with the support group and Gijs Laarman to discuss what we did, what problems we encounter and what we will continue on Wednesday.
 ### What did I do?
