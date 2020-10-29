@@ -14,15 +14,29 @@ First I came up with the idea to visualize the main question below:
 
 The problem with this main question is that it is a fairly complex main question. Based on the feedback I received from @razpudding, I decided to formulate my question slightly differently. I also made my research question more interesting by involving accessibility. My main question now is:
 
-> **How about parking an electric car that charges compared to parking when you are disabled in the Netherlands?**
+>**What about parking an electric car compared to parking as a disabled person in the Netherlands?**
+
 
 #### Hypothesis / My assumption
 *I think there are more electric charging points available than there are disabled parking spaces.*
 
-#### Sub questions:
+### Sub questions:
 For the main question I came up with a number of sub questions:
-* How many disabled parking spaces are there?
-* How many parking spaces for electric cars are there?
-* Where are parking facilities for electric cars in the Netherlands?
-* Where are parking facilities for disabled people in the Netherlands?
+  1. What is the ratio of parking spaces for    electric cars / disabled parking spaces in the Netherlands?
+  My assumption is that there are fewer parking spaces available for the disabled than for electric cars. So I think the ratio is 1/3.
+  2. Where are parking facilities for disabled people in the Netherlands?
+  My assumption is that there are more parking facilities for disabled people in the big cities.
+  3. Where are parking facilities for electric cars in the Netherlands?
+  My assumption is that there are fewer parking facilities for electric cars in the big cities.
 
+### Required datasets & variables
+To make a visualization, I will use the RDW datasets:
+* [SPECIFICATIES PARKEERGEBIED]()
+* [GEO Parkeer Garages]()
+
+The variables I need:
+* AreaId
+* DisabledAccess
+* ChargingPointCapacity
+* Location
+* AreaDesc
