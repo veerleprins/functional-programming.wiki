@@ -1,7 +1,7 @@
 ## Concept
 The concept / theme for this data visualization is **the comparison of parking an electric car and parking as an invalid**.
-<img width="400" alt="Disabled Parking Sign on the ground" src="https://user-images.githubusercontent.com/35265583/97592998-88f55100-1a01-11eb-8872-f455ea10441e.jpg">
-<img width="400" alt="Charging electric car sign on green background" src="https://user-images.githubusercontent.com/35265583/97593017-8eeb3200-1a01-11eb-893a-79fbfe4c3934.jpg">
+<img width="500" height="300" alt="Disabled Parking Sign on the ground" src="https://user-images.githubusercontent.com/35265583/97592998-88f55100-1a01-11eb-8872-f455ea10441e.jpg">
+<img width="500" height="300" alt="Charging electric car sign on green background" src="https://user-images.githubusercontent.com/35265583/97593017-8eeb3200-1a01-11eb-893a-79fbfe4c3934.jpg">
 
 <!-- ![Disabled parking](https://user-images.githubusercontent.com/35265583/97592998-88f55100-1a01-11eb-8872-f455ea10441e.jpg)
 ![Charging electric car sign](https://user-images.githubusercontent.com/35265583/97593017-8eeb3200-1a01-11eb-893a-79fbfe4c3934.jpg) -->
