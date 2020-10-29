@@ -22,13 +22,14 @@ fetchJSONdata().then(fullData => {
 ```
 
 
-Then I used the method **.map()** to create an array of all the eye colors of the dataset. I have shown this map method below. It can be seen that of the total dataset (*fullData*) I return all values from the column 'eyeColor'. I save this in the variable **allEyeColours**:
+Then I used the method **.map()** to create an array of all the eye colors of the dataset. I have shown this map method below. It can be seen that of the total dataset (*fullData*) I returned all values from the column 'eyeColor'. I saved this in the variable **allEyeColours**:
 ```javascript
 let allEyeColours = fullData.map((value) => {
   return value.oogKleur;
 });
 ```
-After this I wanted to remove all hash marks from the values. I did this by using the **.replace()** and **.filter()** method. From the array with all eye colors (*allEyeColours*) I filter on the colors that have a '#' and change it with .replace() to "":
+After this I wanted to remove all hash marks from the values. I did this by using the **.replace()** and **.filter()** method. From the array with all eye colors (*allEyeColours*) I filtered on the colors that have a '#' and replaced it with "".
 ```javascript
 let newEyeColours = allEyeColours.filter(colour => colour.replace("#", ));
 ```
+After this I found out that .filter() was not the right method for this. This is because .filter() only returns a value in an array if the conditions are true [Source](https://www.freecodecamp.org/news/javascript-map-reduce-and-filter-explained-with-examples/). The correct method for this is the .map () where I loop through each value and adjust the value slightly (changing "#" to ""). For this reason I changed the .filter() to the .map().
