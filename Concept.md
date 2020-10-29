@@ -23,11 +23,11 @@ The problem with this main question is that it is a fairly complex main question
 ### Sub questions:
 For the main question I came up with a number of sub questions:
 1. What is the ratio of parking spaces for electric cars / disabled parking spaces in the Netherlands?
-⋅⋅⋅My assumption is that there are fewer parking spaces available for the disabled than for electric cars. So I think the ratio is 1/3.
+| My assumption is that there are fewer parking spaces available for the disabled than for electric cars. So I think the ratio is 1/3.
 2. Where are parking facilities for disabled people in the Netherlands?
-⋅⋅⋅My assumption is that there are more parking facilities for disabled people in the big cities.
+| My assumption is that there are more parking facilities for disabled people in the big cities.
 3. Where are parking facilities for electric cars in the Netherlands?
-⋅⋅⋅My assumption is that there are fewer parking facilities for electric cars in the big cities.
+| My assumption is that there are fewer parking facilities for electric cars in the big cities.
 
 ### Required datasets & variables
 To make a visualization, I will use the RDW datasets:
