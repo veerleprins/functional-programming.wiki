@@ -7,3 +7,28 @@ First, I started fetching the dataset in my code. This actually went wrong right
 ```terminal
 $ python -m SimpleHTTPServer 8800
 ```
+
+After this I started to load the JSON data (which Jonah had made from the excel file) using an async function:
+```javascript
+let fetchJSONdata = async () => {
+  const response = await fetch('../data/userData.json');
+  const data = await response.json();
+  return data;
+}
+
+fetchJSONdata().then(fullData => {
+  console.log('Data is loaded!');
+})
+```
+
+
+Then I used the method **.map()** to create an array of all the eye colors of the dataset. I have shown this map method below. It can be seen that of the total dataset (*fullData*) I return all values from the column 'eyeColor'. I save this in the variable **allEyeColours**:
+```javascript
+let allEyeColours = fullData.map((value) => {
+  return value.oogKleur;
+});
+```
+After this I wanted to remove all hash marks from the values. I did this by using the **.replace()** and **.filter()** method. From the array with all eye colors (*allEyeColours*) I filter on the colors that have a '#' and change it with .replace() to "":
+```javascript
+let newEyeColours = allEyeColours.filter(colour => colour.replace("#", ));
+```
