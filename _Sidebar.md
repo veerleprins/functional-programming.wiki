@@ -1,5 +1,5 @@
 **Functional Programming:**
-* :house: [Home](https://github.com/veerleprins/functional-programming/wiki)
+* [:house: Home](https://github.com/veerleprins/functional-programming/wiki)
 * :page_facing_up: [Case](https://github.com/veerleprins/functional-programming/wiki/Case)
 * :star: [Insights](https://github.com/veerleprins/functional-programming/wiki/Insights)
 * :mag: [Research](https://github.com/veerleprins/functional-programming/wiki/Research)
