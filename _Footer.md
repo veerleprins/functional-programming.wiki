@@ -1,1 +1,1 @@
-&amp; Veerle Prins, 2020. 
+:copyright: Veerle Prins, 2020. 
