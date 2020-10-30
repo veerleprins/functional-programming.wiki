@@ -3,7 +3,14 @@ To be able to work with the datasets, they must first be loaded into the code. T
 ### Survey dataset
 First of all, of course, I started with the survey data of the CMD-students who followed the information design semester. This was an excel file. Fortunately, [Jonah Meijers](https://github.com/theonejonahgold) had already converted this to a JSON file so that it is easier to load it into the code.
 
-To load this dataset I started with the API fetch function. As you can see, I was busy fetching the data first, as this was not going quite well with the node server I had. This was because I couldn't see it in the console, only in my terminal. With the help of Lauren's explanation I started a local server via python. Because of this I suddenly saw my output in the console.
+To load this dataset I started by setting up a local server. I tried this by using my node for this. Because of block tech I have already worked with a node server. Only this didn't quite work the way I wanted. I saw nothing in my console, but I did see in the terminal. With the help of Lauren's explanation I started a local server via python. 
+I started with the code below: 
+``` $ node script.js```
+
+Because I couldn't get anything in the console, I used the local python server that Laurens told about:
+``` $ python -m SimpleHTTPServer 8800```
+
+Because of this I suddenly saw my output in the console. So I started with the script that I have shown below.
 
 ```javascript
 let fetchJSONdata = async () => {
