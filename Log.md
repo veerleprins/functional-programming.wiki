@@ -32,7 +32,7 @@ Around 4:00 PM we had a stand-up with the support group and Gijs Laarman to disc
 * Watched some videos about Regular Expressions (regex) and the methods .replace(), .split() and .match() on YouTube.
 
 ### What went right?
-What went well today is that I already started looking at regex as I didn't know it yet. In addition, I thought it was nice that I attended that JavaScript refresher lecture to become familiar with JavaScript again.
+What went right today is that I already started looking at regex as I didn't know it yet. In addition, I thought it was nice that I attended that JavaScript refresher lecture to become familiar with JavaScript again.
 
 ### What went wrong?
 What didn't go well today was mainly that I didn't really understand the total assignment yet. I didn't really know where and how to start yet. I have indicated this in the stand-up.
@@ -50,7 +50,7 @@ Around 4:00 PM we had a stand-up with the support group and Laurens Aarnoudse to
 * Removed the '#' signs from the eye colors column.
 
 ### What went right?
-What went well was that I managed to remove all '#' signs from the eye color dataset and that I can continue with this on Thursday.
+What went right was that I managed to remove all '#' signs from the eye color dataset and that I can continue with this on Thursday.
 
 ### What went wrong?
 Today I did not have a lot of concentration, so I felt I could not do that much. Also, I thought you could extract the JSON data from your fetch and save it as variable while you couldn't. I searched for this for 1.5 hours without success.
@@ -61,7 +61,7 @@ Today I did not have a lot of concentration, so I felt I could not do that much.
 
 Around 4:40 PM we had a stand-up with the support group and Gijs Laarman to discuss what we did, what problems we encounter and what we will continue on Wednesday.
 ### What did I do?
-* All eye color strings converted to lowercase (.toLowerCase ()) and the rgb string converted to 3 numbers in an array.
+* All eye color strings converted to lowercase (.toLowerCase()) and the rgb string converted to 3 numbers in an array.
 * The wiki log has been updated all the way through today.
 * Watched videos on YouTube how I can convert rgb to hex color code.
 
@@ -69,6 +69,47 @@ Around 4:40 PM we had a stand-up with the support group and Gijs Laarman to disc
 ### What went wrong?
 
 ## Friday 23/10/20
+### What did I do?
+### What went right?
+### What went wrong?
+
+
+## Monday 26/10/20 - Stand-up with support-group only
+We started the day with a lecture from Danny who explained callbacks, promises and async await features. He told us that it is better to understand promises well before you work with async await functions.
+
+After this lecture we had a call with the support groups to brainstorm through a mind map to gain insights for the final delivery. The idea of this is to come up with a subtheme that you can find insights that are interesting for visualizing the data.
+
+After this there was another call with the entire group to discuss these brainstorming sessions. The most important thing today is to come up with different research questions and sub-questions that we find interesting and where a data visualization is the final answer.
+
+At about 4:00 PM there was another stand-up call with the support group to discuss what everyone has done that day and what they will be doing the next day.
+
+### What did I do?
+* Think about sub-themes of the whole theme of 'cars in the city' and creating a mindmap.
+* Creating a total mindmap with the support group.
+* Thinking about research questions about the sub-theme environment and accessibility.
+* 
+
+### What went right?
+### What went wrong?
+
+## Thuesday 27/10/20
+We started the day with a stand-up from Laurens who
+### What did I do?
+### What went right?
+### What went wrong?
+
+## Wednesday 28/10/20
+### What did I do?
+### What went right?
+### What went wrong?
+
+## Thursday 29/10/20
+Helped Merlijn with rgb code 
+### What did I do?
+### What went right?
+### What went wrong?
+
+## Friday 30/10/20
 ### What did I do?
 ### What went right?
 ### What went wrong?
