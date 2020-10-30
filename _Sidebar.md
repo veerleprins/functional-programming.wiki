@@ -1,9 +1,8 @@
-**Functional Programming:**
+**Functional Programming:**   
+
 [:house: Home](https://github.com/veerleprins/functional-programming/wiki)   
 
-[:page_facing_up: Case](https://github.com/veerleprins/functional-programming/wiki/Case)   
-
-[:star: Insights](https://github.com/veerleprins/functional-programming/wiki/Insights)   
+[:page_facing_up: Case](https://github.com/veerleprins/functional-programming/wiki/Case)    
 
 [:mag: Research](https://github.com/veerleprins/functional-programming/wiki/Research)   
 
